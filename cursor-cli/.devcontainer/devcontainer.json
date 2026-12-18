@@ -1,0 +1,29 @@
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the
+// README at: https://github.com/devcontainers/templates/tree/main/src/debian
+{
+	"name": "Debian",
+	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
+	"image": "mcr.microsoft.com/devcontainers/base:trixie",
+
+	// Features to add to the dev container. More info: https://containers.dev/features.
+	"features": {
+		"ghcr.io/nolanjx/devcontainer-features/cursor:1": {}
+	},
+
+	// Use 'forwardPorts' to make a list of ports inside the container available locally.
+	// "forwardPorts": [],
+
+	// Configure tool-specific properties.
+	// "customizations": {},
+
+	// Uncomment to connect as root instead. More info: https://aka.ms/dev-containers-non-root.
+	// "remoteUser": "root"
+
+	"containerEnv": {
+		"TZ": "${localEnv:TZ:UTC}"
+	},
+	"remoteEnv": {
+		"CURSOR_API_KEY": ""
+	},
+	"postCreateCommand": "mkdir -p ~/.cursor && if [ -f .cursor/cli-config.json ]; then cp .cursor/cli-config.json ~/.cursor/cli-config.json; elif [ -f user-level/.cursor/cli-config.json ]; then cp user-level/.cursor/cli-config.json ~/.cursor/cli-config.json; else curl -fsSL https://raw.githubusercontent.com/NolanJX/cursor-cli-config/main/user-level/.cursor/cli-config.json -o ~/.cursor/cli-config.json; fi"
+}
