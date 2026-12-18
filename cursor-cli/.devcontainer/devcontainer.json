@@ -25,5 +25,5 @@
 	"remoteEnv": {
 		"CURSOR_API_KEY": ""
 	},
-	"postCreateCommand": "mkdir -p ~/.cursor && if [ -f .cursor/cli-config.json ]; then cp .cursor/cli-config.json ~/.cursor/cli-config.json; elif [ -f user-level/.cursor/cli-config.json ]; then cp user-level/.cursor/cli-config.json ~/.cursor/cli-config.json; else curl -fsSL https://raw.githubusercontent.com/NolanJX/cursor-cli-config/main/user-level/.cursor/cli-config.json -o ~/.cursor/cli-config.json; fi"
+	"postCreateCommand": "mkdir -p ~/.cursor && if [ -f .cursor/cli-config.json ]; then cp .cursor/cli-config.json ~/.cursor/cli-config.json; elif [ -f user-level/.cursor/cli-config.json ]; then cp user-level/.cursor/cli-config.json ~/.cursor/cli-config.json; else curl -fsSL https://raw.githubusercontent.com/NolanJX/agent-config/main/cursor-cli/user-level/.cursor/cli-config.json -o ~/.cursor/cli-config.json; fi"
 }
