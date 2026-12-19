@@ -2,9 +2,17 @@
 
 My personal configs for agent CLIs.
 
+- `antigravity-cli/` — Antigravity CLI
 - `claude-code/` — Claude Code, migrated from [claude-code-config](https://github.com/NolanJX/claude-code-config)
 - `cursor-cli/` — Cursor CLI, migrated from [cursor-cli-config](https://github.com/NolanJX/cursor-cli-config)
 
 ## Skills
 
 My skills live in [agent-skills](https://github.com/NolanJX/agent-skills).
+
+## Permissions
+
+Reference docs:
+
+- Antigravity CLI — [Permissions](https://antigravity.google/docs/permissions/)
+- Claude Code — [Configure permissions](https://code.claude.com/docs/en/permissions)

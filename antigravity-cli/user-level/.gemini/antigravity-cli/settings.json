@@ -1,11 +1,16 @@
 {
   "permissions": {
     "allow": [
+      "command(echo)",
       "command(git diff)",
       "command(git log)",
       "command(git mv)",
+      "command(git status)",
       "command(grep)",
+      "command(head)",
       "command(ls)",
+      "command(pwd)",
+      "command(rg)",
       "command(uname)",
       "command(uv run ruff)",
       "command(uv run ty)"

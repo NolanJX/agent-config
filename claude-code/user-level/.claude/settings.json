@@ -6,10 +6,30 @@
   "cleanupPeriodDays": 99999,
   "disableDeepLinkRegistration": "disable",
   "permissions": {
-    "deny": [
-      "Read(**/.env)"
+    "allow": [
+      "Bash(echo *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git mv *)",
+      "Bash(git status *)",
+      "Bash(grep *)",
+      "Bash(head *)",
+      "Bash(ls *)",
+      "Bash(pwd)",
+      "Bash(rg *)",
+      "Bash(uname *)",
+      "Bash(uv run ruff *)",
+      "Bash(uv run ty *)"
     ],
-    "defaultMode": "manual"
+    "defaultMode": "manual",
+    "deny": [
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(sudo *)",
+      "Edit(**/.env*)",
+      "Read(**/.env*)",
+      "Write(**/.env*)"
+    ]
   },
   "skipWebFetchPreflight": true
 }

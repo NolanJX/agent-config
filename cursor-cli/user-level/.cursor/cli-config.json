@@ -6,14 +6,23 @@
     "allow": [
       "Shell(echo)",
       "Shell(git diff)",
+      "Shell(git log)",
+      "Shell(git mv)",
       "Shell(git status)",
+      "Shell(grep)",
       "Shell(head)",
       "Shell(ls)",
       "Shell(pwd)",
-      "Shell(rg)"
+      "Shell(rg)",
+      "Shell(uname)",
+      "Shell(uv run ruff)",
+      "Shell(uv run ty)"
     ],
     "deny": [
       "Read(**/.env*)",
+      "Shell(git commit)",
+      "Shell(git push)",
+      "Shell(sudo)",
       "Write(**/.env*)"
     ]
   }
