@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "command(git diff)",
+      "command(git log)",
+      "command(git mv)",
+      "command(grep)",
+      "command(ls)",
+      "command(uname)",
+      "command(uv run ruff)",
+      "command(uv run ty)"
+    ],
+    "deny": [
+      "command(git commit)",
+      "command(git push)",
+      "command(sudo)",
+      "read_file(.env)",
+      "write_file(.env)"
+    ],
+    "v2Migrated": true
+  },
+  "usageIndicators": [
+    "context"
+  ]
+}
