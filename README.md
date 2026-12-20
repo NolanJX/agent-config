@@ -16,3 +16,5 @@ Reference docs:
 
 - Antigravity CLI — [Permissions](https://antigravity.google/docs/permissions/)
 - Claude Code — [Configure permissions](https://code.claude.com/docs/en/permissions)
+
+Cursor CLI `approvalMode`: `allowlist`, `auto-review`, `unrestricted` — prefer `unrestricted` in dev containers.
