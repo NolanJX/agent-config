@@ -14,6 +14,12 @@ The `◈ ` response prefix acts as a canary: if it disappears, the agent has lik
 
 My skills live in [agent-skills](https://github.com/NolanJX/agent-skills).
 
+## Plugins
+
+Reference docs:
+
+- Antigravity CLI — [Build plugins](https://antigravity.google/docs/build-plugins/)
+
 ## Permissions
 
 Reference docs:
