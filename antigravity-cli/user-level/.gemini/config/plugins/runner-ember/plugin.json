@@ -1,0 +1,12 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "runner-ember",
+  "displayName": "Runner Muse Ember",
+  "version": "1.0.0",
+  "description": "Delegate context-heavy subtasks to Cursor CLI (Muse Ember model).",
+  "logo": "",
+  "author": "nolan",
+  "repository": "https://github.com/NolanJX/agent-config",
+  "license": "MIT",
+  "keywords": ["cursor-cli", "delegation", "subtask", "muse-ember"]
+}
