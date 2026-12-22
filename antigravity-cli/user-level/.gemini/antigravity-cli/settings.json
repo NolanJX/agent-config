@@ -25,6 +25,8 @@
     "v2Migrated": true
   },
   "usageIndicators": [
-    "context"
+    "context",
+    "quota",
+    "reset"
   ]
 }
